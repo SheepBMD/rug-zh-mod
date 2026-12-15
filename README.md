@@ -10,9 +10,10 @@
 
 ## 下载
 
-- GitHub Releases：<https://github.com/SheepBMD/rug-zh-mod/releases/tag/v1.1.0-zh-fix-1>  
-  下载附件：`Rug-v1.1.0-汉化修复版-黑山老妖修改版.zip`
-- Gitee 仓库：<https://gitee.com/SheepBMD/rug-zh-mod>
+zip 托管在 Gitee 公开仓库（GitHub 网页上传限制 25MB，包体 42MB，故二进制文件放 Gitee）：
+
+- https://gitee.com/SheepBMD/rug-zh-mod/raw/master/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
+- 仓库目录：https://gitee.com/SheepBMD/rug-zh-mod
 
 压缩包 sha256：`a1c3f968bc418c34a1090f5b081f3cee44392d134085c19865b4d6accc9bc573`  
 包内 `Rug.dll` sha256：`ade65272df9ee58fb57878c66534e74d66e8622fce7e1fba6949ed9c4e1fa986`
@@ -35,7 +36,7 @@
 
 ## 修改内容
 
-- 用户可见界面文本完整汉化；`Rug` / `own` 在显示层译为「地毯」/「我的地毯」，逻辑路径与注册表键值保持英文以免破坏程序。
+- 用户可见界面文本完整汉化；`Rug` / `own` 在显示层译为「地毯」/「我的地毯」，逻辑路径与注册表键值保持英文。
 - 修复自选图片无限累积、选图后仍显示上一张、托盘菜单在弹出瞬间重建导致的异常。
 - 恢复「我的地毯」缩略图；设置窗口为 5 张内置图案 + 1 张自定义图。
 - 发布包不收集任何个人信息，也不收集任何用户自定义的图片。
