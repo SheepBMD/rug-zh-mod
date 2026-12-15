@@ -12,8 +12,9 @@
 
 两个仓库内容一致，任选其一：
 
-- GitHub 下载：https://github.com/SheepBMD/rug-zh-mod/raw/main/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
-- Gitee 下载：https://gitee.com/SheepBMD/rug-zh-mod/raw/master/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
+- **GitHub Release 附件（推荐）**：https://github.com/SheepBMD/rug-zh-mod/releases/download/v1.1.0-zh-fix-1/Rug-v1.1.0-zh-fix-1.zip
+- GitHub 仓库直链：https://github.com/SheepBMD/rug-zh-mod/raw/main/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
+- Gitee 仓库直链：https://gitee.com/SheepBMD/rug-zh-mod/raw/master/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
 - 仓库目录：https://github.com/SheepBMD/rug-zh-mod / https://gitee.com/SheepBMD/rug-zh-mod
 
 压缩包 sha256：`a1c3f968bc418c34a1090f5b081f3cee44392d134085c19865b4d6accc9bc573`  
