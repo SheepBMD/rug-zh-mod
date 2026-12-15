@@ -10,10 +10,11 @@
 
 ## 下载
 
-zip 托管在 Gitee 公开仓库（GitHub 网页上传限制 25MB，包体 42MB，故二进制文件放 Gitee）：
+两个仓库内容一致，任选其一：
 
-- https://gitee.com/SheepBMD/rug-zh-mod/raw/master/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
-- 仓库目录：https://gitee.com/SheepBMD/rug-zh-mod
+- GitHub 下载：https://github.com/SheepBMD/rug-zh-mod/raw/main/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
+- Gitee 下载：https://gitee.com/SheepBMD/rug-zh-mod/raw/master/Rug-v1.1.0-%E6%B1%89%E5%8C%96%E4%BF%AE%E5%A4%8D%E7%89%88-%E9%BB%91%E5%B1%B1%E8%80%81%E5%A6%96%E4%BF%AE%E6%94%B9%E7%89%88.zip
+- 仓库目录：https://github.com/SheepBMD/rug-zh-mod / https://gitee.com/SheepBMD/rug-zh-mod
 
 压缩包 sha256：`a1c3f968bc418c34a1090f5b081f3cee44392d134085c19865b4d6accc9bc573`  
 包内 `Rug.dll` sha256：`ade65272df9ee58fb57878c66534e74d66e8622fce7e1fba6949ed9c4e1fa986`
