@@ -1,4 +1,1 @@
-# SHA-256 校验值
-
-Rug-v1.1.0-汉化修复版-黑山老妖修改版.zip  a1c3f968bc418c34a1090f5b081f3cee44392d134085c19865b4d6accc9bc573
-Rug.dll  ade65272df9ee58fb57878c66534e74d66e8622fce7e1fba6949ed9c4e1fa986
+b6779983948832bf9b478ccd3e92aa2372ad43548b66cf4a3177c8a5b0d105cc *Rug-v1.1.0-汉化修复版-黑山老妖修改版.zip
